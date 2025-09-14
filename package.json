@@ -1,0 +1,25 @@
+{
+  "name": "tanmay-t-bhosale",
+  "version": "1.0.0",
+  "description": "This is a npm package to log my resume to the terminal.",
+  "main": "index.js",
+  "bin": {
+    "tanmay-t-bhosale": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tanmayyy-Codes/tanmay-t-bhosale.git"
+  },
+  "keywords": [
+    "resume"
+  ],
+  "author": "Tanmay Bhosale",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Tanmayyy-Codes/tanmay-t-bhosale/issues"
+  },
+  "homepage": "https://github.com/Tanmayyy-Codes/tanmay-t-bhosale#readme"
+}

@@ -1,0 +1,17 @@
+# Development files
+.git
+.gitignore
+node_modules/
+*.log
+test/
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
